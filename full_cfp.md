@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-11-29
+- Generated on: 2026-11-30
 
 ## 1. 2026 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)
 - Event ID: 70663
@@ -1111,7 +1111,7 @@
 ## 139. 2027 International Conference on Innovations and Advances in Cognitive Systems (ICIACS)
 - Event ID: 71381
 - CFP Deadline: 2026-11-29
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Components, Circuits, Devices and Systems; Computing and Processing
 - CFP Scope: Cognitive engineering is a relatively new discipline that gains a significant research attraction in this age of big data and Artificial Intelligence (AI). Cognitive systems are human-centred systems that supports and mimic human cognitive abilities such as decision-making, reasoning and problem-solving. Cognitive systems are now considered as a primary source for enabling cognitive interaction between humans and IT-based systems. ICIACS 2027 is an international conference initiated with a research theme “Computational Intelligence and Next-Generation Cognitive Systems”. This conference intends to enable a research discussion on the implementation of various computational intelligence methods, such as multi-task learning, transfer learning, deep learning, etc. to address the variety of challenges confronting the cognitive systems.
 - API Details: https://conference-api.ieee.org/public/details?id=71381

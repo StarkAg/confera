@@ -1,16 +1,9 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "total": 271,
-  "open": 95,
-  "hybridOpen": 53,
+  "open": 94,
+  "hybridOpen": 52,
   "next": [
-    {
-      "acronym": "ICIACS",
-      "title": "2027 International Conference on Innovations and Advances in Cognitive Systems (ICIACS)",
-      "city": "Kangeyam",
-      "cfp": "2026-11-29",
-      "format": "hybrid"
-    },
     {
       "acronym": "MISSF",
       "title": "2027 2nd International Conference on Multidisciplinary Innovations For Smart & Sustainable Future (MISSF)",
@@ -86,6 +79,13 @@
       "title": "2027 17th International Conference on Cloud Computing, Data Science & Engineering (Confluence)",
       "city": "Noida",
       "cfp": "2026-12-04",
+      "format": "inperson"
+    },
+    {
+      "acronym": "ICAIDSSC",
+      "title": "2027 International Conference on Artificial Intelligence, Data Science and Smart Sustainable Computing (ICAIDSSC)",
+      "city": "Coimbatore",
+      "cfp": "2026-12-05",
       "format": "inperson"
     }
   ]
