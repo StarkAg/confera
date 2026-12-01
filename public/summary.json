@@ -1,51 +1,9 @@
 {
-  "updated": "2026-11-30",
-  "total": 271,
-  "open": 94,
-  "hybridOpen": 52,
+  "updated": "2026-12-01",
+  "total": 274,
+  "open": 92,
+  "hybridOpen": 51,
   "next": [
-    {
-      "acronym": "MISSF",
-      "title": "2027 2nd International Conference on Multidisciplinary Innovations For Smart & Sustainable Future (MISSF)",
-      "city": "Dhule",
-      "cfp": "2026-11-30",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "ICCCISP",
-      "title": "2027 International Conference on Cognitive Computing and Intelligent Signal Processing (ICCCISP)",
-      "city": "Pandharpur",
-      "cfp": "2026-11-30",
-      "format": "inperson"
-    },
-    {
-      "acronym": "ICRCICN",
-      "title": "2027 Eighth International Conference on Research in Computational Intelligence and Communication Networks (ICRCICN)",
-      "city": "Kalyani",
-      "cfp": "2026-11-30",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "IC3ECSBHI",
-      "title": "2027 3rd International Conference on Cognitive Computing in Engineering, Communications, Sciences and Biomedical Health Informatics (IC3ECSBHI)",
-      "city": "Greater Noida -NCR Delhi",
-      "cfp": "2026-11-30",
-      "format": "inperson"
-    },
-    {
-      "acronym": "SANKALP",
-      "title": "2027 IEEE International Conference on Sustainable AI, Networks, Knowledge and Learning Paradigms (SANKALP)",
-      "city": "Gwalior",
-      "cfp": "2026-11-30",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "ICCCA",
-      "title": "2027 IEEE 8th International Conference on Computing, Communication, and Automation (ICCCA)",
-      "city": "Greater Noida",
-      "cfp": "2026-11-30",
-      "format": "inperson"
-    },
     {
       "acronym": "IDCCSF",
       "title": "2027 International Conference on Intelligent Devices, Computing and Communication for a Sustainable Future (IDCCSF)",
@@ -87,6 +45,48 @@
       "city": "Coimbatore",
       "cfp": "2026-12-05",
       "format": "inperson"
+    },
+    {
+      "acronym": "INDIACom",
+      "title": "2027 14th International Conference on Computing for Sustainable Global Development (INDIACom)",
+      "city": "New Delhi",
+      "cfp": "2026-12-07",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICOECA",
+      "title": "2027 7th International Conference on Expert Clouds and Applications (ICOECA)",
+      "city": "Bengaluru",
+      "cfp": "2026-12-09",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "CSNT",
+      "title": "2027 IEEE 16th International Conference on Communication Systems and Network Technologies (CSNT)",
+      "city": "Khajuraho, Gwalior",
+      "cfp": "2026-12-10",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "GIET",
+      "title": "2027 International Conference on Next Generation of Green Information and Emerging Technologies (GIET)",
+      "city": "Gunupur",
+      "cfp": "2026-12-10",
+      "format": "inperson"
+    },
+    {
+      "acronym": "ICSEMI",
+      "title": "2027 International Conference on Smart Energy, Mobility, and Intelligent Infrastructure (ICSEMI)",
+      "city": "Alappuzha",
+      "cfp": "2026-12-11",
+      "format": "inperson"
+    },
+    {
+      "acronym": "RAEEUCCI",
+      "title": "2027 International Conference on Recent Advances in Electrical, Electronics, Ubiquitous Communication, and Computational Intelligence (RAEEUCCI)",
+      "city": "Chennai",
+      "cfp": "2026-12-11",
+      "format": "hybrid"
     }
   ]
 }
