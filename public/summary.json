@@ -1,30 +1,9 @@
 {
-  "updated": "2026-12-01",
-  "total": 274,
-  "open": 92,
-  "hybridOpen": 51,
+  "updated": "2026-12-02",
+  "total": 275,
+  "open": 90,
+  "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "IDCCSF",
-      "title": "2027 International Conference on Intelligent Devices, Computing and Communication for a Sustainable Future (IDCCSF)",
-      "city": "Chennai",
-      "cfp": "2026-12-01",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "WIE-RISE",
-      "title": "2027 1st Conference on WIE-RISE: Revolutionizing Innovation in Smart Engineering (WIE-RISE)",
-      "city": "Jamshedpur",
-      "cfp": "2026-12-01",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "ICATI",
-      "title": "2027 IEEE Nexo-Tech - International Conference on Advanced Technologies and Innovations (ICATI)",
-      "city": "PALAKKAD",
-      "cfp": "2026-12-01",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICAECA",
       "title": "2027 4th International Conference on Advancements in Electrical, Electronics, Communication, Computing and Automation (ICAECA)",
@@ -86,6 +65,27 @@
       "title": "2027 International Conference on Recent Advances in Electrical, Electronics, Ubiquitous Communication, and Computational Intelligence (RAEEUCCI)",
       "city": "Chennai",
       "cfp": "2026-12-11",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICTMIM",
+      "title": "2027 7th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)",
+      "city": "Kanyakumari",
+      "cfp": "2026-12-12",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ISACC",
+      "title": "2027 International Conference on Intelligent Systems, Advanced Computing and Communication (ISACC)",
+      "city": "Silchar",
+      "cfp": "2026-12-15",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ESCI",
+      "title": "2027 International Conference on Emerging Smart Computing and Informatics (ESCI)",
+      "city": "Pune",
+      "cfp": "2026-12-15",
       "format": "hybrid"
     }
   ]
