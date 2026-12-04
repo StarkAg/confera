@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-02",
-  "total": 275,
+  "updated": "2026-12-04",
+  "total": 269,
   "open": 90,
   "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "ICAECA",
-      "title": "2027 4th International Conference on Advancements in Electrical, Electronics, Communication, Computing and Automation (ICAECA)",
-      "city": "Coimbatore",
-      "cfp": "2026-12-02",
-      "format": "hybrid"
-    },
     {
       "acronym": "Confluence",
       "title": "2027 17th International Conference on Cloud Computing, Data Science & Engineering (Confluence)",
@@ -87,6 +80,13 @@
       "city": "Pune",
       "cfp": "2026-12-15",
       "format": "hybrid"
+    },
+    {
+      "acronym": "ICCC",
+      "title": "2027 7th International Conference on Control, Communication, and Computing (ICCC)",
+      "city": "Trivandrum",
+      "cfp": "2026-12-15",
+      "format": "inperson"
     }
   ]
 }
