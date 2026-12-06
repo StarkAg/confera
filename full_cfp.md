@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-05
+- Generated on: 2026-12-06
 
 ## 1. 2026 Conference on Indian Design, Semiconductors, Packaging and Systems Program (IDSPS)
 - Event ID: 72729
@@ -1015,7 +1015,7 @@
 ## 127. 2027 International Conference on Artificial Intelligence, Data Science and Smart Sustainable Computing (ICAIDSSC)
 - Event ID: 70560
 - CFP Deadline: 2026-12-05
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis
 - CFP Scope: The International Conference on Artificial Intelligence, Data Science and Smart Sustainable Computing (ICAIDSSC 2026) aims to serve as a premier global forum that brings together leading academicians, scientists, research scholars, industry professionals, and innovators from around the world. The conference provides a dynamic platform for the presentation and exchange of groundbreaking research ideas, emerging methodologies, and advanced applications that drive progress in Artificial Intelligence, Data Science, Machine Learning, Smart Computing, and Sustainable Intelligent Systems.  This international forum promotes the dissemination of high-quality research contributions spanning theoretical foundations, algorithmic advancements, system-level implementations, and interdisciplinary explorations. The conference covers broad spectrum of domains including intelligent automation, deep learning, IoT-enabled smart environments, cyber-physical systems, cloud-edge computing & green computing.
 - API Details: https://conference-api.ieee.org/public/details?id=70560

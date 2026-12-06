@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "total": 263,
-  "open": 90,
+  "open": 89,
   "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "ICAIDSSC",
-      "title": "2027 International Conference on Artificial Intelligence, Data Science and Smart Sustainable Computing (ICAIDSSC)",
-      "city": "Coimbatore",
-      "cfp": "2026-12-05",
-      "format": "inperson"
-    },
     {
       "acronym": "INDIACom",
       "title": "2027 14th International Conference on Computing for Sustainable Global Development (INDIACom)",
@@ -86,6 +79,13 @@
       "title": "2027 IEEE 2nd International Conference on Smart Power, Energy, Renewables, and Transportation (SPERT)",
       "city": "Surat",
       "cfp": "2026-12-15",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "IIPS-CoMET",
+      "title": "2027 Integrating Interdisciplinary Perspectives and Solutions: Conference on Modern AI, Entrepreneurship & Technology (IIPS-CoMET)",
+      "city": "Indore",
+      "cfp": "2026-12-21",
       "format": "hybrid"
     }
   ]
