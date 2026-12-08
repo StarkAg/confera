@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "total": 262,
   "open": 89,
   "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "INDIACom",
-      "title": "2027 14th International Conference on Computing for Sustainable Global Development (INDIACom)",
-      "city": "New Delhi",
-      "cfp": "2026-12-07",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICOECA",
       "title": "2027 7th International Conference on Expert Clouds and Applications (ICOECA)",
@@ -87,6 +80,13 @@
       "city": "Indore",
       "cfp": "2026-12-21",
       "format": "hybrid"
+    },
+    {
+      "acronym": "ICISNGET",
+      "title": "2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)",
+      "city": "kurnool",
+      "cfp": "2026-12-28",
+      "format": "inperson"
     }
   ]
 }
