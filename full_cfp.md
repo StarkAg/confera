@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-08
+- Generated on: 2026-12-09
 
 ## 1. 2026 9th International Conference on Recent Trends in Advanced Computing (ICRTAC)
 - Event ID: 70537
@@ -1940,7 +1940,15 @@
 - CFP Scope: 2027 International Conference on Networks, Computers and Communications (ICNCCom 2027) is aimed to serve as an international forum to provide a unique platform to the fellow academic community, industry experts, practitioners, researchers, and developers working in the field Networks, Computer Science, Artificial Intelligence and Wireless communications, for exchanging knowledge, experience, and findings by demonstrating new results and present emerging directions in the ICNCCom 2027.
 - API Details: https://conference-api.ieee.org/public/details?id=73918
 
-## 243. 2027 5th International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
+## 243. 2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)
+- Event ID: 74217
+- CFP Deadline: 2027-01-01
+- CFP Status: open
+- Field of Interest: Bioengineering; Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis; Transportation
+- CFP Scope: 1. Artificial Intelligence, Machine Learning, Deep Learning & Intelligent Computing  2. Computer Vision, Natural Language Processing & Multimodal Intelligence  3. 6G, Wireless Communication, IoT & Intelligent Networking  4. Cybersecurity, Privacy, Blockchain & Secure Computing  5. Cyber-Physical Systems, Digital Twins & Smart Infrastructure  6. Sustainable Electronics, VLSI, Embedded Systems & Green Computing  7. Renewable Energy, Power Electronics, Smart Grids & Automation  8. Robotics, Autonomous Systems, Instrumentation & Intelligent Control  9. Sensors, Remote Sensing, Signal Processing & Intelligent Perception  10. Biomedical Engineering, Computational Biology & Bioinformatics  11. Cloud Computing, Edge Computing & Fog Computing  12. Large Language Models, Generative AI & Agentic Intelligence  13. Information Retrieval, Knowledge Systems & Intelligent Applications
+- API Details: https://conference-api.ieee.org/public/details?id=74217
+
+## 244. 2027 5th International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI)
 - Event ID: 74316
 - CFP Deadline: 2027-05-20
 - CFP Status: open
@@ -1948,7 +1956,7 @@
 - CFP Scope: The main theme of this conference is "Towards Convergence of Intelligent Cyber-Physical Systems and Internet of Things" This concept produces synergies with the more established technologies like Internet of Things [IoT], and Cyber Physical Systems [CPS] to describe and solve many of the challenges from various fields including autonomous systems, smart grids, healthcare monitoring, industrial systems & control, robotics etc. The Fifth International Conference on Intelligent Cyber Physical Systems and Internet of Things [ICoICI 2027] is devoted to advanced computing and networking technologies to enable intelligent and efficient IoT and CPS.
 - API Details: https://conference-api.ieee.org/public/details?id=74316
 
-## 244. 2027 Innovations in Power and Advanced Computing Technologies (i-PACT)
+## 245. 2027 Innovations in Power and Advanced Computing Technologies (i-PACT)
 - Event ID: 73849
 - CFP Deadline: 2027-05-31
 - CFP Status: open
@@ -1956,7 +1964,7 @@
 - CFP Scope: i-PACT-2027 intends to provide a platform for the exchange of ideas among researchers, professionals, academicians, corporate & industry professionals, technically sound students and entrepreneurs in various disciplines across the globe to present the state of the art innovations in power and advanced computing technologies and point out the new trends in current research activities and emerging technologies
 - API Details: https://conference-api.ieee.org/public/details?id=73849
 
-## 245. 2027 1st C. V. Raman Global University International Conference on Emerging Computing and Engineering Technologies (CGUODISHACON)
+## 246. 2027 1st C. V. Raman Global University International Conference on Emerging Computing and Engineering Technologies (CGUODISHACON)
 - Event ID: 73524
 - CFP Deadline: 
 - CFP Status: missing
@@ -1964,7 +1972,7 @@
 - CFP Scope: The conference provides an international forum for researchers, academicians, industry professionals, and students to present and discuss recent advances in emerging computing and engineering technologies. The scope includes artificial intelligence, machine learning, data science, communication systems, 5G/6G networks, Internet of Things, cyber-physical systems, embedded systems, VLSI, signal and image processing, robotics, cloud and edge computing, cybersecurity, and sustainable engineering solutions. The conference aims to promote interdisciplinary research and foster collaboration between academia, industry, and government.
 - API Details: https://conference-api.ieee.org/public/details?id=73524
 
-## 246. 2027 1st International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU)
+## 247. 2027 1st International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU)
 - Event ID: 73502
 - CFP Deadline: 
 - CFP Status: missing
@@ -1972,7 +1980,7 @@
 - CFP Scope: The International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU) aims to provide a multidisciplinary platform for researchers, academicians, scientists, industry professionals, policymakers, innovators, and students to share recent advancements, emerging trends, and practical applications that contribute to sustainable development and societal well-being. The conference focuses on the convergence of engineering, technology, science, management, education, law, Medical Science, and indigenous knowledge systems to address global challenges aligned with the United Nations Sustainable Development Goals (SDGs). It encourages interdisciplinary research that integrates technological innovation with environmental stewardship, social responsibility, economic resilience, and inclusive growth.
 - API Details: https://conference-api.ieee.org/public/details?id=73502
 
-## 247. 2027 International Conference on Secure Information Systems and Technologies (ICSIST)
+## 248. 2027 International Conference on Secure Information Systems and Technologies (ICSIST)
 - Event ID: 74144
 - CFP Deadline: 2027-06-05
 - CFP Status: open
@@ -1980,7 +1988,7 @@
 - CFP Scope: The International Conference on Secure Information Systems and Technologies (ICSIST) aims to bring together researchers, academicians, industry experts, and practitioners from around the world to share their latest innovations, research findings, and experiences in the domains of cybersecurity, information assurance, secure computing, and emerging technologies. ICSIST serves as a platform for discussing the design, development, and deployment of secure information systems, privacy-preserving technologies, and intelligent defense mechanisms for modern digital ecosystems.
 - API Details: https://conference-api.ieee.org/public/details?id=74144
 
-## 248. 2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)
+## 249. 2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)
 - Event ID: 74065
 - CFP Deadline: 2026-12-28
 - CFP Status: open
@@ -1988,7 +1996,7 @@
 - CFP Scope: International conference covering intelligent systems and next-generation emerging technologies, including AI, ML, Generative AI, intelligent healthcare, cybersecurity, IoT, edge computing, 5G/6G, sustainable computing, robotics and intelligent automation.
 - API Details: https://conference-api.ieee.org/public/details?id=74065
 
-## 249. 2027 International Conference on Intelligent Systems, Cybernetics, and Smart Technologies (ISCST)
+## 250. 2027 International Conference on Intelligent Systems, Cybernetics, and Smart Technologies (ISCST)
 - Event ID: 74117
 - CFP Deadline: 2027-02-15
 - CFP Status: open
@@ -1996,7 +2004,7 @@
 - CFP Scope: The International Conference on Intelligent Systems, Cybernetics, and Smart Technologies (ISCST) provides a global platform for researchers, academicians, scientists, and industry professionals to share advances in Artificial Intelligence, Machine Learning, Data Analytics, Cybernetics, Intelligent Computing, and Smart Technologies. The conference covers Deep Learning, Generative AI, Explainable AI, Data Mining, Intelligent Decision Systems, Intelligent Control, Robotics, Autonomous Systems, IoT, Edge/Fog/Cloud Computing, Smart Cities, Healthcare, Agriculture, Intelligent Transportation, Industry 4.0/5.0, Cyber-Physical Systems, Digital Twins, Federated Learning, AI Security, Privacy, and Green AI. ISCST welcomes innovative theoretical, methodological, experimental, and application-oriented research advancing intelligent, secure, adaptive, autonomous, and sustainable solutions for a smarter future.
 - API Details: https://conference-api.ieee.org/public/details?id=74117
 
-## 250. 2027 International Conference on Future Computing and Intelligent Technologies (ICFCIT)
+## 251. 2027 International Conference on Future Computing and Intelligent Technologies (ICFCIT)
 - Event ID: 73888
 - CFP Deadline: 2027-04-20
 - CFP Status: open
@@ -2004,7 +2012,7 @@
 - CFP Scope: The latest innovations in computing and knowledge are revolutionizing society, driving rapid transformations across industries, with artificial intelligence, quantum computing, and edge computing at the forefront. Artificial intelligence is advancing through deep learning, generative models, and autonomous systems, enabling machines to augment human decision-making across healthcare, finance, and governance. Quantum computing is emerging as a disruptive force with the potential for exponential gains in solving problems in cryptography, optimization, and materials science beyond the reach of classical systems. Edge computing is decentralizing intelligence by bringing computation closer to the data source, enabling real-time processing and improved privacy for IoT, smart cities, and autonomous systems. Together, these technologies are reshaping infrastructures and raising new challenges around security, sustainability, and responsible deployment.
 - API Details: https://conference-api.ieee.org/public/details?id=73888
 
-## 251. 2027 Second International Conference on Secure IoT and Cybersecurity (ICOSICS)
+## 252. 2027 Second International Conference on Secure IoT and Cybersecurity (ICOSICS)
 - Event ID: 74412
 - CFP Deadline: 2027-06-21
 - CFP Status: open
@@ -2012,7 +2020,7 @@
 - CFP Scope: Secure IoT and cybersecurity are essential to protect sensitive data, ensure privacy, and maintain trust in billions of connected devices. They safeguard critical infrastructures and daily life systems from cyberattacks, disruptions, and safety risks. The International Conference on Secure IoT and Cybersecurity (ICOSICS) aims to bring together researchers, developers, and practitioners to explore and advance innovative solutions ensuring the security, privacy, and resilience of emerging IoT technologies. The conference will span the full spectrum from theoretical foundations to practical implementations, across both industrial and consumer applications.
 - API Details: https://conference-api.ieee.org/public/details?id=74412
 
-## 252. 2027 International Conference on Computational Intelligence and Smart Communication (CISC)
+## 253. 2027 International Conference on Computational Intelligence and Smart Communication (CISC)
 - Event ID: 74196
 - CFP Deadline: 2027-05-15
 - CFP Status: open
@@ -2020,7 +2028,7 @@
 - CFP Scope: The International Conference on Computational Intelligence and Smart Communication (CISC-2027) provides a platform for researchers, academicians, industry professionals, and students to share recent innovations, trends, and challenges in computational intelligence and smart communication. The conference promotes interdisciplinary research and practical solutions in AI and data analytics, computer vision, biomedical systems, cybersecurity, cloud computing, IoT, mathematical modelling, next-generation communication, VLSI, microelectronics, and emerging intelligent technologies. CISC-2027 features keynote talks, technical paper presentations, and interactive sessions for knowledge exchange and networking. All papers undergo rigorous double-blind peer review to ensure quality and originality. The conference aims to strengthen academia–industry collaboration and advance intelligent, secure, sustainable, and application-oriented technologies.
 - API Details: https://conference-api.ieee.org/public/details?id=74196
 
-## 253. 2027 International Conference on Quantum Informatics, Communication Systems and Applications (IQICSA)
+## 254. 2027 International Conference on Quantum Informatics, Communication Systems and Applications (IQICSA)
 - Event ID: 72196
 - CFP Deadline: 2027-02-10
 - CFP Status: open
@@ -2028,7 +2036,7 @@
 - CFP Scope: IQICSA-2027 dedicated to exploring how quantum principles are transforming the way computation is conceived, built, and applied. The conference creates a shared space for researchers, technologists, educators, and industry innovators to exchange ideas, challenge assumptions, and present breakthroughs that push beyond classical limits. This event is designed not just to report progress, but to shape the direction of quantum computing research and development in the years ahead. The major scope of conference is given below: 1. Quantum Informatics & Information Theory 2. Quantum Computing Technologies 3. Quantum applications in Healthcare and drug discovery, Finance and optimization , Smart cities and IoT , Defense, cybersecurity, and Quantum-enhanced AI and data analytics 4. Quantum Communication & Cryptography 5. Quantum Hardware & Devices 6. Quantum Communication Systems & Networks (Next-Gen)
 - API Details: https://conference-api.ieee.org/public/details?id=72196
 
-## 254. 2027 6th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA)
+## 255. 2027 6th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA)
 - Event ID: 74519
 - CFP Deadline: 2027-06-18
 - CFP Status: open
@@ -2036,7 +2044,7 @@
 - CFP Scope: Sasurie College of Engineering organizing the 6th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA 2027) to be held on 4-6, October 2027. This conference will discuss the impact of transition to the recent Industrial Revolution on Efficiency, Ecosystem, Infrastructure, and Competitiveness of industrial operation. The impact of innovative mechanisms like IoT and Blockchain on supply chain support and other industrial applications are mainly focused.  The conference also covers the impact of IoT and Blockchain on optimizing the industrial decentralization, connectivity, services delivery and logistic operations in terms of exploring the real-time industrial applications to improve the production and accuracy.
 - API Details: https://conference-api.ieee.org/public/details?id=74519
 
-## 255. 2027 3rd International Conference on Computing, Sciences, and Communications (ICCSC)
+## 256. 2027 3rd International Conference on Computing, Sciences, and Communications (ICCSC)
 - Event ID: 74007
 - CFP Deadline: 2027-05-25
 - CFP Status: open
@@ -2044,7 +2052,7 @@
 - CFP Scope: The conference will provide a multidisciplinary platform for original research, innovative technologies, theoretical and experimental studies, engineering applications, and emerging technological developments across Aerospace Engineering, Bioengineering, Communication, Networking and Broadcast Technologies, Transportation, Components, Circuits, Devices and Systems, Computing and Processing, Engineered Materials, Dielectrics and Plasmas, Engineering Profession, Waves and Electromagnetics, Geoscience, Nuclear Engineering, Photonics and Electrooptics, Power, Energy and Industrial Applications, Robotics and Control Systems, and Signal Processing and Analysis. The conference will cover both fundamental and application-oriented research, including Artificial Intelligence, Machine Learning, Generative AI, Deep Learning, Data Science, Computer Vision, Natural Language Processing, Intelligent Computing, Software Engineering, Cybersecurity, Internet of Things, Edge and Cloud Computing, Cyber-Phy
 - API Details: https://conference-api.ieee.org/public/details?id=74007
 
-## 256. 2027 International Conference on Next-Gen Intelligent Computing and Applications (ICONICA)
+## 257. 2027 International Conference on Next-Gen Intelligent Computing and Applications (ICONICA)
 - Event ID: 74598
 - CFP Deadline: 2027-01-12
 - CFP Status: open
@@ -2052,7 +2060,7 @@
 - CFP Scope: ICONICA serves as a premier international platform for researchers, academicians, industry professionals, and thought leaders to present, share, and discuss the latest advancements in next generation intelligent computing, artificial intelligence, and their practical applications. The conference emphasizes innovative research, emerging technologies, and interdisciplinary approaches that shape the future of intelligent computing. By fostering knowledge exchange, research collaboration, and professional networking, ICONICA aims to strengthen the connection between academia and industry, encourage technological innovation, and promote intelligent solutions that address real world challenges. The conference also seeks to inspire global collaboration, facilitate the exchange of groundbreaking ideas, and contribute to the advancement of intelligent computing technologies for a smarter and more sustainable future.
 - API Details: https://conference-api.ieee.org/public/details?id=74598
 
-## 257. 2027 International Conference on Advances in Blockchain, Human-Centric AI, and Cyber Security (ABHAY)
+## 258. 2027 International Conference on Advances in Blockchain, Human-Centric AI, and Cyber Security (ABHAY)
 - Event ID: 73252
 - CFP Deadline: 2027-05-15
 - CFP Status: open
@@ -2060,7 +2068,7 @@
 - CFP Scope: ABHAY 2027 focuses on recent advances in cybersecurity, trustworthy AI, blockchain technologies, privacy, digital trust, and human-centric computing for building secure and resilient digital ecosystems. The conference provides a platform for discussing secure, intelligent, and people-centric technologies that address emerging challenges in the digital world. It aims to foster collaboration between academia, industry, and policymakers to shape a safer and more trustworthy digital future.
 - API Details: https://conference-api.ieee.org/public/details?id=73252
 
-## 258. 2027 IEEE International Conference on Intelligent Systems, Smart and Green Technologies (ICISSGT)
+## 259. 2027 IEEE International Conference on Intelligent Systems, Smart and Green Technologies (ICISSGT)
 - Event ID: 73587
 - CFP Deadline: 2027-09-01
 - CFP Status: open
@@ -2068,7 +2076,7 @@
 - CFP Scope: The conference aims to bring together researchers, academicians, industry professionals, practitioners, students, and policymakers from academia, government, industry, and research organizations to exchange innovative ideas and recent advancements in Electrical Engineering, Electronics, Computer Engineering, Artificial Intelligence, Machine Learning, Information Technology, and related disciplines. With a focus on the United Nations Sustainable Development Goals (SDGs), the conference provides a platform for presenting high-quality research, fostering interdisciplinary collaboration, and promoting sustainable technological innovations. The technical program will include keynote and invited talks by eminent experts, along with technical paper presentations covering emerging areas such as Generative AI, Neural Networks, IoT, Data Analytics, Autonomous Systems, Smart Grid Technologies, Energy-Efficient Systems, AI-driven Healthcare, Smart Computing, and Educational Technologies.
 - API Details: https://conference-api.ieee.org/public/details?id=73587
 
-## 259. 2028 International Conference on Artificial Intelligence in Photonic Systems (Photonics AI)
+## 260. 2028 International Conference on Artificial Intelligence in Photonic Systems (Photonics AI)
 - Event ID: 74212
 - CFP Deadline: 2027-05-14
 - CFP Status: open
@@ -2076,7 +2084,7 @@
 - CFP Scope: Photonics AI 2028 – International Conference on Artificial Intelligence in Photonic Systems is an interdisciplinary global forum that brings together researchers, academicians, and industry experts to explore the convergence of artificial intelligence and photonic technologies. The conference focuses on advancing intelligent photonic systems for next-generation computing, communications, sensing, and imaging, including areas such as optical neural networks, silicon photonics, AI-driven optical communications, and quantum photonics. It aims to foster innovation in energy-efficient, high-speed, and intelligent light-based technologies that will shape future AI-enabled infrastructures and smart systems worldwide.
 - API Details: https://conference-api.ieee.org/public/details?id=74212
 
-## 260. 2028 IEEE Wireless Communications and Networking Conference (WCNC)
+## 261. 2028 IEEE Wireless Communications and Networking Conference (WCNC)
 - Event ID: 73304
 - CFP Deadline: 2027-09-14
 - CFP Status: open
@@ -2084,7 +2092,7 @@
 - CFP Scope: IEEE WCNC is the world premier wireless event that brings together industry professionals, academics, and individuals from government agencies and other institutions to exchange information and ideas on the advancement of wireless communications and networking technology. The conference will feature a comprehensive technical program offering numerous technical sessions with papers showcasing the latest technologies, applications and services. In addition, the conference program includes workshops, tutorials, keynote talks from industrial leaders and renowned academics, panel discussions, a large exhibition, business and industrial forums.
 - API Details: https://conference-api.ieee.org/public/details?id=73304
 
-## 261. 2028 IEEE International Conference on Power Electronic Converters for Transportation and Energy Applications (PECTEA)
+## 262. 2028 IEEE International Conference on Power Electronic Converters for Transportation and Energy Applications (PECTEA)
 - Event ID: 69240
 - CFP Deadline: 2028-01-01
 - CFP Status: open
@@ -2092,7 +2100,7 @@
 - CFP Scope: Power Converter Topologies, Components and Devices, Power Electronics for Renewable Energy Systems and Energy Storage, Electric Mobility and Transportation, Power Flow Control and Power Quality, Electric Drives and Control, Power System Protection, High Voltage Applications
 - API Details: https://conference-api.ieee.org/public/details?id=69240
 
-## 262. 2028 IEEE World Congress on Computational Intelligence (WCCI)
+## 263. 2028 IEEE World Congress on Computational Intelligence (WCCI)
 - Event ID: 70776
 - CFP Deadline: 
 - CFP Status: missing

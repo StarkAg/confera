@@ -1,7 +1,7 @@
 # CFP Deadline Missing Report
 
-- CFP Deadline missing: 15 of 262
-- Generated on: 2026-12-08
+- CFP Deadline missing: 15 of 263
+- Generated on: 2026-12-09
 
 ## Conferences with Missing CFP Deadline
 
@@ -19,6 +19,6 @@
 | 167 | 2027 1st Dronacharya International Conference on Intelligent Computing and Emerging Technologies (DICON) | Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers |
 | 209 | 2027 Third International Conference on Advances in Computer Science, Electrical, Electronics, and Communication Technologies (CE2CT) | Bioengineering; Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; Engineered Materials, Dielectrics and Plasmas; Engineering Profession; Fields, Waves and Electromagnetics; General Topics for Engineers; Photonics and Electrooptics; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis; Transportation |
 | 223 | 2027 IEEE 5th International Conference on Device Intelligence, Computing and Communication Technologies (DICCT) | Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; Engineered Materials, Dielectrics and Plasmas; Photonics and Electrooptics; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
-| 245 | 2027 1st C. V. Raman Global University International Conference on Emerging Computing and Engineering Technologies (CGUODISHACON) | Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Robotics and Control Systems; Signal Processing and Analysis |
-| 246 | 2027 1st International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU) | Communication, Networking and Broadcast Technologies; Engineering Profession; General Topics for Engineers; Power, Energy and Industry Applications |
-| 262 | 2028 IEEE World Congress on Computational Intelligence (WCCI) | Computing and Processing; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
+| 246 | 2027 1st C. V. Raman Global University International Conference on Emerging Computing and Engineering Technologies (CGUODISHACON) | Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Robotics and Control Systems; Signal Processing and Analysis |
+| 247 | 2027 1st International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU) | Communication, Networking and Broadcast Technologies; Engineering Profession; General Topics for Engineers; Power, Energy and Industry Applications |
+| 263 | 2028 IEEE World Congress on Computational Intelligence (WCCI) | Computing and Processing; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
