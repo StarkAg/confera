@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "total": 263,
-  "open": 90,
-  "hybridOpen": 49,
+  "open": 89,
+  "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "ICOECA",
-      "title": "2027 7th International Conference on Expert Clouds and Applications (ICOECA)",
-      "city": "Bengaluru",
-      "cfp": "2026-12-09",
-      "format": "hybrid"
-    },
     {
       "acronym": "CSNT",
       "title": "2027 IEEE 16th International Conference on Communication Systems and Network Technologies (CSNT)",
@@ -86,6 +79,13 @@
       "title": "2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)",
       "city": "kurnool",
       "cfp": "2026-12-28",
+      "format": "inperson"
+    },
+    {
+      "acronym": "ACCESS",
+      "title": "2027 5th International Conference on Advances in Computing, Communication, Embedded and Secure Systems (ACCESS)",
+      "city": "Ernakulam",
+      "cfp": "2026-12-30",
       "format": "inperson"
     }
   ]

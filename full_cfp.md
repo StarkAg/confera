@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-09
+- Generated on: 2026-12-10
 
 ## 1. 2026 9th International Conference on Recent Trends in Advanced Computing (ICRTAC)
 - Event ID: 70537
@@ -1047,7 +1047,7 @@
 ## 131. 2027 7th International Conference on Expert Clouds and Applications (ICOECA)
 - Event ID: 72581
 - CFP Deadline: 2026-12-09
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Communication, Networking and Broadcast Technologies; Computing and Processing
 - CFP Scope: Recent years have witnessed that the knowledge-based systems have the ability to exhibit a higher level of intelligent performance as human experts. Expert systems help to solve the computationally complicated real-time applications by processing only the explicitly stated knowledge parameters. With new technologies like cloud computing, IoT, Sustainable computing it has been critical to meet the quality requirements of intelligent knowledge-based systems like expert systems. The emerging researches in the area of Artificial Intelligence, Expert Systems and computing technologies are changing the landscape of Intelligent Systems in real-time applications. This 7th International Conference on Expert Clouds and Applications [ICOECA 2027] is solely dedicated to discovering the new research insights on Artificial Intelligence, Big Data, Cloud Computing, Sustainability, Knowledge-based Expert Systems.
 - API Details: https://conference-api.ieee.org/public/details?id=72581
