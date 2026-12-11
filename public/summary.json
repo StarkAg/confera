@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-10",
-  "total": 263,
+  "updated": "2026-12-11",
+  "total": 262,
   "open": 89,
   "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "CSNT",
-      "title": "2027 IEEE 16th International Conference on Communication Systems and Network Technologies (CSNT)",
-      "city": "Khajuraho, Gwalior",
-      "cfp": "2026-12-10",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "GIET",
-      "title": "2027 International Conference on Next Generation of Green Information and Emerging Technologies (GIET)",
-      "city": "Gunupur",
-      "cfp": "2026-12-10",
-      "format": "inperson"
-    },
     {
       "acronym": "ICSEMI",
       "title": "2027 International Conference on Smart Energy, Mobility, and Intelligent Infrastructure (ICSEMI)",
@@ -68,6 +54,13 @@
       "format": "hybrid"
     },
     {
+      "acronym": "ICGTSS",
+      "title": "2027 International Conference on Green Technology and Smart Systems (ICGTSS)",
+      "city": "Mogra",
+      "cfp": "2026-12-20",
+      "format": "hybrid"
+    },
+    {
       "acronym": "IIPS-CoMET",
       "title": "2027 Integrating Interdisciplinary Perspectives and Solutions: Conference on Modern AI, Entrepreneurship & Technology (IIPS-CoMET)",
       "city": "Indore",
@@ -87,6 +80,13 @@
       "city": "Ernakulam",
       "cfp": "2026-12-30",
       "format": "inperson"
+    },
+    {
+      "acronym": "CICN",
+      "title": "2027 IEEE 19th International Conference on Computational Intelligence and Communication Networks (CICN)",
+      "city": "Indore",
+      "cfp": "2026-12-31",
+      "format": "hybrid"
     }
   ]
 }
