@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-11",
-  "total": 262,
-  "open": 89,
+  "updated": "2026-12-12",
+  "total": 252,
+  "open": 88,
   "hybridOpen": 48,
   "next": [
-    {
-      "acronym": "ICSEMI",
-      "title": "2027 International Conference on Smart Energy, Mobility, and Intelligent Infrastructure (ICSEMI)",
-      "city": "Alappuzha",
-      "cfp": "2026-12-11",
-      "format": "inperson"
-    },
-    {
-      "acronym": "RAEEUCCI",
-      "title": "2027 International Conference on Recent Advances in Electrical, Electronics, Ubiquitous Communication, and Computational Intelligence (RAEEUCCI)",
-      "city": "Chennai",
-      "cfp": "2026-12-11",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICTMIM",
       "title": "2027 7th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)",
@@ -86,6 +72,20 @@
       "title": "2027 IEEE 19th International Conference on Computational Intelligence and Communication Networks (CICN)",
       "city": "Indore",
       "cfp": "2026-12-31",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "WAMS",
+      "title": "2027 IEEE Wireless Antenna and Microwave Symposium (WAMS)",
+      "city": "Tadepalligudem",
+      "cfp": "2026-12-31",
+      "format": "inperson"
+    },
+    {
+      "acronym": "COGNIA",
+      "title": "2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)",
+      "city": "Kolkata",
+      "cfp": "2027-01-01",
       "format": "hybrid"
     }
   ]
