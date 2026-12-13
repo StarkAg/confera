@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-12",
-  "total": 252,
-  "open": 88,
-  "hybridOpen": 48,
+  "updated": "2026-12-13",
+  "total": 251,
+  "open": 87,
+  "hybridOpen": 47,
   "next": [
-    {
-      "acronym": "ICTMIM",
-      "title": "2027 7th International Conference on Trends in Material Science and Inventive Materials (ICTMIM)",
-      "city": "Kanyakumari",
-      "cfp": "2026-12-12",
-      "format": "hybrid"
-    },
     {
       "acronym": "ISACC",
       "title": "2027 International Conference on Intelligent Systems, Advanced Computing and Communication (ISACC)",
@@ -86,6 +79,13 @@
       "title": "2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)",
       "city": "Kolkata",
       "cfp": "2027-01-01",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICISS",
+      "title": "2027 9th International Conference on Intelligent Sustainable Systems (ICISS)",
+      "city": "Tirunelveli",
+      "cfp": "2027-01-09",
       "format": "hybrid"
     }
   ]
