@@ -1,30 +1,9 @@
 {
-  "updated": "2026-12-15",
-  "total": 249,
-  "open": 87,
-  "hybridOpen": 47,
+  "updated": "2026-12-16",
+  "total": 247,
+  "open": 84,
+  "hybridOpen": 44,
   "next": [
-    {
-      "acronym": "ISACC",
-      "title": "2027 International Conference on Intelligent Systems, Advanced Computing and Communication (ISACC)",
-      "city": "Silchar",
-      "cfp": "2026-12-15",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "ESCI",
-      "title": "2027 International Conference on Emerging Smart Computing and Informatics (ESCI)",
-      "city": "Pune",
-      "cfp": "2026-12-15",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "SPERT",
-      "title": "2027 IEEE 2nd International Conference on Smart Power, Energy, Renewables, and Transportation (SPERT)",
-      "city": "Surat",
-      "cfp": "2026-12-15",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICGTSS",
       "title": "2027 International Conference on Green Technology and Smart Systems (ICGTSS)",
@@ -86,6 +65,27 @@
       "title": "2027 6th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
       "city": "Noida",
       "cfp": "2027-01-11",
+      "format": "inperson"
+    },
+    {
+      "acronym": "ICONICA",
+      "title": "2027 International Conference on Next-Gen Intelligent Computing and Applications (ICONICA)",
+      "city": "Bengaluru",
+      "cfp": "2027-01-12",
+      "format": "inperson"
+    },
+    {
+      "acronym": "CCGE",
+      "title": "2027 3rd International Conference on Computing, Communication and Green Engineering (CCGE)",
+      "city": "Pune",
+      "cfp": "2027-01-15",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICCC",
+      "title": "2027 7th International Conference on Control, Communication, and Computing (ICCC)",
+      "city": "Trivandrum",
+      "cfp": "2027-01-15",
       "format": "inperson"
     }
   ]
