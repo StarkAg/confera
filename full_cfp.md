@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-20
+- Generated on: 2026-12-21
 
 ## 1. 2026 3rd International Conference on Artificial Intelligence Trends and Pattern Recognition (ICAITPR)
 - Event ID: 70786
@@ -759,7 +759,7 @@
 ## 95. 2027 International Conference on Green Technology and Smart Systems (ICGTSS)
 - Event ID: 74173
 - CFP Deadline: 2026-12-20
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Bioengineering; Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; Engineered Materials, Dielectrics and Plasmas; Engineering Profession; Fields, Waves and Electromagnetics; General Topics for Engineers; Photonics and Electrooptics; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis; Transportation
 - CFP Scope: The International Conference on Green Technology and Smart Systems 2027 (ICGTSS 2027) aims to provide a multidisciplinary platform for researchers, academicians, industry professionals, and students to present and discuss recent advances in green technologies, intelligent systems, sustainable energy, smart transportation, automation, artificial intelligence, IoT, robotics, smart grids, electric vehicles, and related emerging technologies. The conference will promote innovative research and practical solutions contributing toward sustainable, energy-efficient, intelligent, and environmentally responsible systems.
 - API Details: https://conference-api.ieee.org/public/details?id=74173

@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "total": 219,
-  "open": 84,
-  "hybridOpen": 44,
+  "open": 83,
+  "hybridOpen": 43,
   "next": [
-    {
-      "acronym": "ICGTSS",
-      "title": "2027 International Conference on Green Technology and Smart Systems (ICGTSS)",
-      "city": "Mogra",
-      "cfp": "2026-12-20",
-      "format": "hybrid"
-    },
     {
       "acronym": "IIPS-CoMET",
       "title": "2027 Integrating Interdisciplinary Perspectives and Solutions: Conference on Modern AI, Entrepreneurship & Technology (IIPS-CoMET)",
@@ -85,6 +78,13 @@
       "acronym": "ICCC",
       "title": "2027 7th International Conference on Control, Communication, and Computing (ICCC)",
       "city": "Trivandrum",
+      "cfp": "2027-01-15",
+      "format": "inperson"
+    },
+    {
+      "acronym": "SPeCS",
+      "title": "2027 IEEE International Conference on Signal, Power and Computing Systems (SPeCS)",
+      "city": "Silchar",
       "cfp": "2027-01-15",
       "format": "inperson"
     }
