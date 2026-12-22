@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-21",
-  "total": 219,
-  "open": 83,
-  "hybridOpen": 43,
+  "updated": "2026-12-22",
+  "total": 217,
+  "open": 82,
+  "hybridOpen": 42,
   "next": [
-    {
-      "acronym": "IIPS-CoMET",
-      "title": "2027 Integrating Interdisciplinary Perspectives and Solutions: Conference on Modern AI, Entrepreneurship & Technology (IIPS-CoMET)",
-      "city": "Indore",
-      "cfp": "2026-12-21",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICISNGET",
       "title": "2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)",
@@ -87,6 +80,13 @@
       "city": "Silchar",
       "cfp": "2027-01-15",
       "format": "inperson"
+    },
+    {
+      "acronym": "ICITSIF",
+      "title": "2027 IEEE 2nd International Conference on Intelligent Technologies for a Sustainable and Inclusive Future (ICITSIF)",
+      "city": "Indore",
+      "cfp": "2027-01-15",
+      "format": "hybrid"
     }
   ]
 }
