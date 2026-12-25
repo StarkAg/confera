@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-24
+- Generated on: 2026-12-25
 
 ## 1. 2026 International Conference on Societal Intelligence and Smart Communities (SISCom)
 - Event ID: 72080
