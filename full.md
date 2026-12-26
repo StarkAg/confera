@@ -3,7 +3,7 @@
 - Source: IEEE conference search via `https://conference-api.ieee.org/public/searchfacet`
 - Enrichment source: IEEE detail endpoint via `https://conference-api.ieee.org/public/details?id=...`
 - Country filter: `India`
-- Generated on: 2026-12-25
+- Generated on: 2026-12-26
 - Total conferences returned by API: 218
 - Unique conferences written below: 218
 - Detail fetch failures: 0

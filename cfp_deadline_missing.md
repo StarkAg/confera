@@ -1,7 +1,7 @@
 # CFP Deadline Missing Report
 
 - CFP Deadline missing: 16 of 218
-- Generated on: 2026-12-25
+- Generated on: 2026-12-26
 
 ## Conferences with Missing CFP Deadline
 
