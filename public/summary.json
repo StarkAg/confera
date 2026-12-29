@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-28",
-  "total": 217,
+  "updated": "2026-12-29",
+  "total": 216,
   "open": 83,
-  "hybridOpen": 42,
+  "hybridOpen": 43,
   "next": [
-    {
-      "acronym": "ICISNGET",
-      "title": "2027 International Conference on Intelligent Systems and Next Generation Emerging Technologies (ICISNGET)",
-      "city": "kurnool",
-      "cfp": "2026-12-28",
-      "format": "inperson"
-    },
     {
       "acronym": "ACCESS",
       "title": "2027 5th International Conference on Advances in Computing, Communication, Embedded and Secure Systems (ACCESS)",
@@ -85,6 +78,13 @@
       "acronym": "ICITSIF",
       "title": "2027 IEEE 2nd International Conference on Intelligent Technologies for a Sustainable and Inclusive Future (ICITSIF)",
       "city": "Indore",
+      "cfp": "2027-01-15",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICETTI",
+      "title": "2027 International Conference on Emerging Trends in Technologies for Industry (ICETTI)",
+      "city": "Navi Mumbai",
       "cfp": "2027-01-15",
       "format": "hybrid"
     }
