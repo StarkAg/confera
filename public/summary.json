@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-30",
-  "total": 215,
+  "updated": "2026-12-31",
+  "total": 216,
   "open": 83,
   "hybridOpen": 43,
   "next": [
-    {
-      "acronym": "ACCESS",
-      "title": "2027 5th International Conference on Advances in Computing, Communication, Embedded and Secure Systems (ACCESS)",
-      "city": "Ernakulam",
-      "cfp": "2026-12-30",
-      "format": "inperson"
-    },
     {
       "acronym": "CICN",
       "title": "2027 IEEE 19th International Conference on Computational Intelligence and Communication Networks (CICN)",
@@ -87,6 +80,13 @@
       "city": "Navi Mumbai",
       "cfp": "2027-01-15",
       "format": "hybrid"
+    },
+    {
+      "acronym": "ICATIECE",
+      "title": "2027 Third International Conference on Advanced Technologies in Intelligent Control, Environment, Computing & Communication Engineering (ICATIECE)",
+      "city": "Bangalore",
+      "cfp": "2027-01-15",
+      "format": "inperson"
     }
   ]
 }

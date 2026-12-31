@@ -1,7 +1,7 @@
 # CFP Deadline Missing Report
 
-- CFP Deadline missing: 16 of 215
-- Generated on: 2026-12-30
+- CFP Deadline missing: 16 of 216
+- Generated on: 2026-12-31
 
 ## Conferences with Missing CFP Deadline
 
@@ -22,4 +22,4 @@
 | 196 | 2027 1st C. V. Raman Global University International Conference on Emerging Computing and Engineering Technologies (CGUODISHACON) | Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Robotics and Control Systems; Signal Processing and Analysis |
 | 197 | 2027 1st International Conference on Emerging Research in Novel Technologies & Utilities (ICERNTU) | Communication, Networking and Broadcast Technologies; Engineering Profession; General Topics for Engineers; Power, Energy and Industry Applications |
 | 203 | 2027 IEEE 6th International Conference on Innovative Sustainable Computational Technologies (CISCT) | Bioengineering; Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
-| 215 | 2028 IEEE World Congress on Computational Intelligence (WCCI) | Computing and Processing; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
+| 216 | 2028 IEEE World Congress on Computational Intelligence (WCCI) | Computing and Processing; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis |
