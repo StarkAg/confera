@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "total": 216,
-  "open": 83,
-  "hybridOpen": 43,
+  "open": 81,
+  "hybridOpen": 42,
   "next": [
-    {
-      "acronym": "CICN",
-      "title": "2027 IEEE 19th International Conference on Computational Intelligence and Communication Networks (CICN)",
-      "city": "Indore",
-      "cfp": "2026-12-31",
-      "format": "hybrid"
-    },
-    {
-      "acronym": "WAMS",
-      "title": "2027 IEEE Wireless Antenna and Microwave Symposium (WAMS)",
-      "city": "Tadepalligudem",
-      "cfp": "2026-12-31",
-      "format": "inperson"
-    },
     {
       "acronym": "COGNIA",
       "title": "2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)",
@@ -87,6 +73,20 @@
       "city": "Bangalore",
       "cfp": "2027-01-15",
       "format": "inperson"
+    },
+    {
+      "acronym": "ICFIST",
+      "title": "2027 International Conference on Future Intelligence and Sustainable Technologies (ICFIST)",
+      "city": "Delhi",
+      "cfp": "2027-01-15",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICSEDIS",
+      "title": "2027 Second International Conference on Smart Electronic Devices and Intelligent Systems (ICSEDIS)",
+      "city": "Chiramanangad",
+      "cfp": "2027-01-16",
+      "format": "hybrid"
     }
   ]
 }

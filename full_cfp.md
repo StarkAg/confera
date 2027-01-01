@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2026-12-31
+- Generated on: 2027-01-01
 
 ## 1. 2027 40th International Conference on VLSI Design and 26th International Conference on Embedded Systems (VLSID)
 - Event ID: 73230
@@ -911,7 +911,7 @@
 ## 114. 2027 IEEE 19th International Conference on Computational Intelligence and Communication Networks (CICN)
 - Event ID: 73334
 - CFP Deadline: 2026-12-31
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; Engineering Profession; Fields, Waves and Electromagnetics; Power, Energy and Industry Applications; Signal Processing and Analysis
 - CFP Scope: • Communication systems and Communicaiton Standards • Soft computing, Fuzzy Systems and ANN • Sensors and sensor networks • Security and authentication • Air Interface, Wavepropagation and Antennas • Mathematical Modeling and simulation • Data Mining, Web Technology and Ontology • Parallel and distributed systems • Microwave Theory and Techniques • Microwave Devices and Circuits • Adhoc Networks and wireless networks • IT and Management • RFIDs and applicatons • Embedded systems design and Hardware Implementation • Cloud computing, Green Computing • Vehicular Technology and networks • Image, speech and Signal Processing • Computer Vision and AI • Biometry and Bio-informatics • Information security and Network security • Simulation and Hardware implementation techniques • Control systems, Power Systems, transmission system • Big Data and Internet of Things • MIMO and MEMS • VLSI and SOCs and Special session on Clean Energy and sustainable Technology in VLSI
 - API Details: https://conference-api.ieee.org/public/details?id=73334
@@ -1207,7 +1207,7 @@
 ## 151. 2027 IEEE Wireless Antenna and Microwave Symposium (WAMS)
 - Event ID: 72032
 - CFP Deadline: 2026-12-31
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Communication, Networking and Broadcast Technologies; Computing and Processing; Engineered Materials, Dielectrics and Plasmas; Engineering Profession; Fields, Waves and Electromagnetics; Signal Processing and Analysis
 - CFP Scope: Key areas of interest include but are not limited to: • Advanced wireless communication technologies (5G, 6G and beyond) • Antenna theory, design, and applications • Microwave circuits, devices, and systems • Signal processing techniques for communication systems • Emerging trends in RF, millimeter-wave, and terahertz technologies
 - API Details: https://conference-api.ieee.org/public/details?id=72032
