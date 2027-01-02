@@ -1,16 +1,9 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "total": 216,
-  "open": 81,
-  "hybridOpen": 42,
+  "open": 80,
+  "hybridOpen": 41,
   "next": [
-    {
-      "acronym": "COGNIA",
-      "title": "2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)",
-      "city": "Kolkata",
-      "cfp": "2027-01-01",
-      "format": "hybrid"
-    },
     {
       "acronym": "ICISS",
       "title": "2027 9th International Conference on Intelligent Sustainable Systems (ICISS)",
@@ -86,6 +79,13 @@
       "title": "2027 Second International Conference on Smart Electronic Devices and Intelligent Systems (ICSEDIS)",
       "city": "Chiramanangad",
       "cfp": "2027-01-16",
+      "format": "hybrid"
+    },
+    {
+      "acronym": "ICDICI",
+      "title": "2027 Seventh International Conference on Data Intelligence and Cognitive Informatics (ICDICI)",
+      "city": "Salem",
+      "cfp": "2027-01-18",
       "format": "hybrid"
     }
   ]

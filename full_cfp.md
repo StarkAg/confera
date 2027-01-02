@@ -2,7 +2,7 @@
 
 - Country: India
 - Source: https://conference-api.ieee.org/public/searchfacet + https://conference-api.ieee.org/public/details
-- Generated on: 2027-01-01
+- Generated on: 2027-01-02
 
 ## 1. 2027 40th International Conference on VLSI Design and 26th International Conference on Embedded Systems (VLSID)
 - Event ID: 73230
@@ -1543,7 +1543,7 @@
 ## 193. 2027 International Conference on Cognitive AI, Data Science, Embedded Systems, Electronics & Intelligent Computing (COGNIA)
 - Event ID: 74217
 - CFP Deadline: 2027-01-01
-- CFP Status: open
+- CFP Status: closed
 - Field of Interest: Bioengineering; Communication, Networking and Broadcast Technologies; Components, Circuits, Devices and Systems; Computing and Processing; General Topics for Engineers; Power, Energy and Industry Applications; Robotics and Control Systems; Signal Processing and Analysis; Transportation
 - CFP Scope: 1. Artificial Intelligence, Machine Learning, Deep Learning & Intelligent Computing  2. Computer Vision, Natural Language Processing & Multimodal Intelligence  3. 6G, Wireless Communication, IoT & Intelligent Networking  4. Cybersecurity, Privacy, Blockchain & Secure Computing  5. Cyber-Physical Systems, Digital Twins & Smart Infrastructure  6. Sustainable Electronics, VLSI, Embedded Systems & Green Computing  7. Renewable Energy, Power Electronics, Smart Grids & Automation  8. Robotics, Autonomous Systems, Instrumentation & Intelligent Control  9. Sensors, Remote Sensing, Signal Processing & Intelligent Perception  10. Biomedical Engineering, Computational Biology & Bioinformatics  11. Cloud Computing, Edge Computing & Fog Computing  12. Large Language Models, Generative AI & Agentic Intelligence  13. Information Retrieval, Knowledge Systems & Intelligent Applications
 - API Details: https://conference-api.ieee.org/public/details?id=74217
